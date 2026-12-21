@@ -1,0 +1,32 @@
+{
+  "./projectss/codecampus.webp": {
+    "src": "./projectss/codecampus-640.webp",
+    "width": 640,
+    "largeWidth": 1254
+  },
+  "./projectss/fintracker.webp": {
+    "src": "./projectss/fintracker-640.webp",
+    "width": 640,
+    "largeWidth": 1254
+  },
+  "./projectss/perfumeweb.webp": {
+    "src": "./projectss/perfumeweb-640.webp",
+    "width": 640,
+    "largeWidth": 1254
+  },
+  "./projectss/prodDashboard.webp": {
+    "src": "./projectss/prodDashboard-640.webp",
+    "width": 640,
+    "largeWidth": 1254
+  },
+  "./projectss/recipe-app.webp": {
+    "src": "./projectss/recipe-app-640.webp",
+    "width": 640,
+    "largeWidth": 1254
+  },
+  "./projectss/schoolweb.webp": {
+    "src": "./projectss/schoolweb-640.webp",
+    "width": 640,
+    "largeWidth": 1254
+  }
+}

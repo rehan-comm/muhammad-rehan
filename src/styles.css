@@ -1,0 +1,9 @@
+@import '@fontsource/lato/latin-400.css';
+@import '@fontsource/lato/latin-700.css';
+@import '@fontsource/archivo-black/latin-400.css';
+@import './global.css';
+@import 'lenis/dist/lenis.css';
+@import './hero.css';
+@import './work.css';
+@import './closing.css';
+@import './polish.css';
