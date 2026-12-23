@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import Hero from './Hero'
 import Work from './Work'
 import Closing from './Closing'
@@ -109,6 +110,7 @@ export default function App() {
         <Work />
         <Closing />
       </main>
+      <SpeedInsights />
     </>
   )
 }
