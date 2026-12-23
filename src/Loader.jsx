@@ -1,14 +1,12 @@
 import { useLayoutEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
-import './loader.css'
 
 export default function Loader({ onLoadingChange }) {
-  const [visible, setVisible] = useState(false)
+  // Render the loader into the initial HTML so it covers the page before hydration.
+  const [visible, setVisible] = useState(true)
   const root = useRef(null)
 
   useLayoutEffect(() => {
-    // Keep the pre-rendered portfolio accessible without JavaScript.
-    setVisible(true)
     onLoadingChange(true)
   }, [onLoadingChange])
 
