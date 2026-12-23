@@ -1,0 +1,51 @@
+.intro-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 20000;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #121212;
+  color: #fff;
+  touch-action: none;
+  cursor: wait;
+}
+
+.intro-loader-word {
+  position: relative;
+  width: min(58vw, 900px);
+  transform-origin: center;
+  will-change: transform, opacity;
+}
+
+.intro-loader-name {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  font-family: 'Archivo Black', 'Arial Black', sans-serif;
+  font-size: 184px;
+  font-weight: 400;
+  letter-spacing: -0.06em;
+}
+
+.intro-loader-caption {
+  position: absolute;
+  top: 88%;
+  right: 0;
+  font-family: Arial, sans-serif;
+  font-size: clamp(9px, 0.85vw, 13px);
+  font-weight: 400;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.intro-loader-caption span {
+  display: inline-block;
+  min-width: 3ch;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .intro-loader-word { width: 78vw; }
+}

@@ -1,10 +1,11 @@
-import { useLayoutEffect, useRef } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Hero from './Hero'
 import Work from './Work'
 import Closing from './Closing'
 import useInteractions from './useInteractions'
+import Loader from './Loader'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -88,6 +89,7 @@ function usePortfolioScroll() {
 
 export default function App() {
   const root = useRef(null)
+  const [loading, setLoading] = useState(false)
   usePortfolioScroll()
   useInteractions(root)
   useLayoutEffect(() => {
@@ -102,8 +104,9 @@ export default function App() {
   }, [])
   return (
     <>
-      <a className="skip-link" href="#projects">Skip to projects</a>
-      <main ref={root} className="relative w-full">
+      <Loader onLoadingChange={setLoading} />
+      <a className="skip-link" href="#projects" inert={loading}>Skip to projects</a>
+      <main ref={root} className="relative w-full" inert={loading}>
         <div className="scroll-progress" aria-hidden="true" />
         <Hero />
         <Work />
