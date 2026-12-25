@@ -116,10 +116,10 @@ function ProjectCard({ project, index }) {
           <h3 id={id}>{title}</h3>
           <p className="work-category">{category}</p>
           <p className="work-description">{description}</p>
-          <ul className="work-tags">{technologies.map(tech => <li key={tech}>{tech}</li>)}</ul>
-          <div className="work-live-wrap">
+          {technologies.length > 0 && <ul className="work-tags">{technologies.map(tech => <li key={tech}>{tech}</li>)}</ul>}
+          {liveUrl && <div className="work-live-wrap">
             <a className="work-live" href={liveUrl} target="_blank" rel="noopener noreferrer" aria-label={`View ${title} live (opens in a new tab)`}>View live</a>
-          </div>
+          </div>}
         </div>
       </div>
     </article>

@@ -71,4 +71,14 @@ export const projects = [
   { ...codeCampus, id: 'project-4', liveUrl: 'https://rehan-comm.github.io/Code-Campus/' },
   { ...schoolWeb, id: 'project-5', liveUrl: 'https://rehan-comm.github.io/The-Smart-Orient-School-System/' },
   { ...perfumeWeb, id: 'project-6', liveUrl: 'https://rehan-comm.github.io/Perfume-Website/' },
+  {
+    id: 'project-7',
+    title: 'Nova',
+    category: 'E-commerce Website',
+    description: 'A storefront for electronics, clothing, and jewellery where shoppers can browse collections, save favourites, and review their shopping bag.',
+    technologies: ['JSX', 'Tailwind CSS', 'JavaScript', 'React'],
+    liveUrl: 'https://nova-eosin-five.vercel.app/',
+    image: './projectss/nova.png',
+    alt: 'Nova storefront homepage displayed on a laptop and a phone',
+  },
 ]
